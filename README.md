@@ -4,6 +4,14 @@ A dark, near-monochrome theme for [Omarchy](https://omarchy.org/): charcoal grey
 
 ![Blood Moon preview](preview.png)
 
+## Install
+
+```bash
+omarchy theme install https://github.com/smetak13/omarchy-blood-moon-theme
+```
+
+Or open the Omarchy menu (Super + Alt + Space) → Install → Style → Theme and paste the URL.
+
 ## Palette
 
 | Role | Colour |
@@ -18,3 +26,7 @@ A dark, near-monochrome theme for [Omarchy](https://omarchy.org/): charcoal grey
 
 - `1-skyline-city.jpg` – fog-drowned city under a red moon
 - `2-red-horizon.jpg` – a slate ring over an endless red grid
+
+## License
+
+MIT
