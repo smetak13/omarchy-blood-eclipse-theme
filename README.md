@@ -25,7 +25,7 @@ Or open the Omarchy menu (Super + Alt + Space) → Install → Style → Theme a
 ## Backgrounds
 
 - `1-skyline-city.jpg` – fog-drowned city under a red moon
-- `2-red-horizon.jpg` – a slate ring over an endless red grid
+- `2-castle-lake.jpg` – a castle on a misty lake, mirrored under the blood moon
 
 ## License
 
