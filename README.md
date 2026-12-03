@@ -1,13 +1,13 @@
-# Blood Moon
+# Blood Eclipse
 
 A dark, near-monochrome theme for [Omarchy](https://omarchy.org/): charcoal greys, a cold slate blue and blood red.
 
-![Blood Moon preview](preview.png)
+![Blood Eclipse preview](preview.png)
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/smetak13/omarchy-blood-moon-theme
+omarchy theme install https://github.com/smetak13/omarchy-blood-eclipse-theme
 ```
 
 Or open the Omarchy menu (Super + Alt + Space) → Install → Style → Theme and paste the URL.
